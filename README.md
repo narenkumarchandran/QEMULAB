@@ -7,7 +7,7 @@ QEMULAB is a full-stack application designed to create, manage, and interact wit
 <!-- Replace the URL below with your video link (YouTube, Vimeo, or direct link to GIF/MP4) -->
 ## Project Demo
 
-[![QEMULAB Project Demo](./assets/thumbnail.png)](https://drive.google.com/file/d/1zQjYbwlrsjynqwyuKtwg6bGdudNBOqnj/view?usp=sharing)
+[![QEMULAB Project Demo](./assets/thumbnail.png)](https://drive.google.com/file/d/1oBKv4FDKv9EMN3TsQa6XH8BKzZXatWxU/view?usp=sharing)
 
 *Click the thumbnail above to watch the full project demonstration video on Google Drive.*
 <!-- OR for a GIF, use this format: -->
@@ -58,7 +58,7 @@ Follow these instructions to set up and run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/aadithyaa9/QEMULAB.git
+git clone https://github.com/narenkumarchandran/QEMULAB.git
 cd QEMULAB
 ```
 
@@ -276,15 +276,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Aadithyaa**
-- GitHub: [@aadithyaa9](https://github.com/aadithyaa9)
-
-## 🙏 Acknowledgments
-
-- QEMU project for powerful virtualization capabilities
-- Apache Guacamole for clientless remote desktop access
-- The open-source community for inspiration and tools
-
----
+**NarenKumar**
+- GitHub: [@narenkumar_C](https://github.com/narenkumarchandran)
 
 **Built with ❤️ for efficient virtual machine management**

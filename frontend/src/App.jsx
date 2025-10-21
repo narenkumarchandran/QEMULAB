@@ -190,10 +190,10 @@ function App() {
   return (
     <div className="App">
       <header>
-        <h1>🖥️ Network Lab</h1>
+        <h1>Sandbox Lab</h1>
         <p>Virtual Machine Management Platform</p>
         <button onClick={testGuacamole} className="test-btn">
-          🔧 Test Guacamole Connection
+          Test Guacamole Connection
         </button>
       </header>
 
@@ -267,7 +267,7 @@ function App() {
                         onClick={() => runNode(node.id)}
                         className="btn btn-success"
                       >
-                        ▶️ Run
+                        Run
                       </button>
                     ) : (
                       <>
@@ -275,14 +275,14 @@ function App() {
                           onClick={() => stopNode(node.id)}
                           className="btn btn-danger"
                         >
-                          ⏹️ Stop
+                          Stop
                         </button>
                         <button 
                           onClick={() => openConsole(node)}
                           className="btn btn-info"
                           title={node.guacamoleUrl ? 'Open console' : 'Console not ready - click for options'}
                         >
-                          💻 Console
+                           Console
                         </button>
                       </>
                     )}
@@ -292,7 +292,7 @@ function App() {
                       className="btn btn-warning"
                       disabled={node.status === 'running'}
                     >
-                      🔄 Wipe
+                      Wipe
                     </button>
                     
                     <button 
@@ -300,7 +300,7 @@ function App() {
                       className="btn btn-danger"
                       disabled={node.status === 'running'}
                     >
-                      🗑️ Delete
+                       Delete
                     </button>
                   </div>
                 </div>

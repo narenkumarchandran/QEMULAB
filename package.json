@@ -1,0 +1,20 @@
+{
+  "name": "qemulab",
+  "version": "1.0.0",
+  "description": "QEMULAB is a full-stack application designed to create, manage, and interact with QEMU-based virtual machines through a simple web interface. It leverages QEMU's efficient qcow2 overlay system for disk management and integrates with Apache Guacamole to provide seamless, in-browser console access to the virtual nodes.",
+  "homepage": "https://github.com/aadithyaa9/QEMULAB#readme",
+  "bugs": {
+    "url": "https://github.com/aadithyaa9/QEMULAB/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aadithyaa9/QEMULAB.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
